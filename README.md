@@ -86,3 +86,9 @@ Made by **[3rr0r303YT on TikTok](https://www.tiktok.com/@3rr0r303yt)** · GitHub
 ## License
 
 [GNU General Public License v3.0](LICENSE). Noxis Recovery is based on TWRP and OrangeFox (both GPL).
+
+## License
+
+Copyright (C) 2026 Real3rr0r303YT
+
+Licensed under the GNU General Public License v3.0 (GPLv3). See [LICENSE](LICENSE).
